@@ -1,0 +1,13 @@
+k,pair,jaccard_mean
+10,MI vs L1-LR,0.343
+10,MI vs RF,0.183
+10,L1-LR vs RF,0.114
+25,MI vs L1-LR,0.227
+25,MI vs RF,0.26
+25,L1-LR vs RF,0.122
+50,MI vs L1-LR,0.18
+50,MI vs RF,0.29
+50,L1-LR vs RF,0.124
+100,MI vs L1-LR,0.169
+100,MI vs RF,0.353
+100,L1-LR vs RF,0.159

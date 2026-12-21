@@ -1,0 +1,9 @@
+variable,times_selected,share_of_sets,domain,label,in_all_sets
+ASDAge_23,15,1.0,Emotional and Mental Health,"Indicator 2.8d: Age of diagnosis for autism/ASD, age 3-17 years",True
+HCABILITY,15,1.0,"Physical, Oral Health and Functional Status",How often health conditions affect ability to do things,True
+K2Q30C,15,1.0,Emotional and Mental Health,Learning disability – severity,True
+K4Q22_R,15,1.0,Health Care Access and Activities,Received treatment or counselling from a mental health professional,True
+MentHCare_23,14,0.93,Health Care Access and Activities,"Indicator 4.4: Received mental health care, age 3-17 years",False
+SpEdAge_23,14,0.93,Community and School Activities,"Indicator 5.1a: Age started special education or early intervention plan, 1- 17 years",False
+cntdiff,14,0.93,"Physical, Oral Health and Functional Status",Count of functional difficulties,False
+K2Q36C,13,0.87,Emotional and Mental Health,Developmental delay – severity,False
