@@ -9,24 +9,23 @@ Görev dağılımı: `pdfs/CENG464 Proje Gorev Dagilimi 4 Kisi (1).pdf`.
 
 ## Klasör yapısı
 
-> **Repoda olmayanlar:** `preprocessing/` (Kişi A'nın teslimi) ve `pdfs/` (proje belgeleri + ham veri) git'e eklenmedi.
-> Repoyu indirdikten sonra A'dan gelen dosyaları `preprocessing/` klasörüne, proje belgelerini `pdfs/` klasörüne
-> aşağıdaki yapıyla koyun. Notebook'lar `preprocessing/preprocess.py` ve `preprocessing/data/` olmadan çalışmaz;
-> `05_extension` ayrıca `pdfs/Complete Variable Names.pdf` dosyasını okur.
+> **Repoda olmayan:** `pdfs/` (proje belgeleri + ham veri) git'e eklenmedi. Repoyu indirdikten sonra proje
+> belgelerini `pdfs/` klasörüne koyun; `05_extension` notebook'u `pdfs/Complete Variable Names.pdf` dosyasını okur.
 
 ```
-pdfs/                         ham veri ve proje belgeleri (görev dağılımı, değişken isimleri, rapor şablonu)
-preprocessing/                Kişi A'nın teslimi
-  preprocess.py               ortak load_inputs(), cv_splits(), build_preprocessor()
-  data/nsch_clean_v2.csv      temiz veri (1978 × 784)
-  data/folds.csv              sabit 5 katlı tabakalı CV fold'ları (seed 42)
-  tables/variable_audit.csv   değişken denetimi (exclusion, alt grup, kopya sütunlar)
+pdfs/                         [git dışı] ham veri ve proje belgeleri (görev dağılımı, değişken isimleri, rapor şablonu)
+data/
+  nsch_clean_v2.csv           [A] temiz veri (1978 × 784)
+  folds.csv                   [A] sabit 5 katlı tabakalı CV fold'ları (seed 42)
+  feature_sets.json           [C] B ve D için seçilen değişken setleri
 notebooks/
+  preprocess.py               [A] ortak load_inputs(), cv_splits(), build_preprocessor()
   02_feature_selection.ipynb  [C] özellik seçimi + RQ1 deneyi
   05_extension.ipynb          [C] E1 Jaccard analizi
-data/feature_sets.json        [C] B ve D için seçilen değişken setleri
+tables/
+  variable_audit.csv          [A] değişken denetimi (exclusion, alt grup, kopya sütunlar)
+  C_*.csv                     [C] sonuç tabloları
 figures/C_*.png               [C] şekiller (300 dpi)
-tables/C_*.csv                [C] sonuç tabloları
 report/C_sections_draft.md    [C] rapor bölümleri taslağı (İngilizce) + slayt planı
 ```
 
