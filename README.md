@@ -18,7 +18,7 @@ data/
   nsch_clean_v2.csv           [A] temiz veri (1978 × 784)
   folds.csv                   [A] sabit 5 katlı tabakalı CV fold'ları (seed 42)
   feature_sets.json           [C] B ve D için seçilen değişken setleri
-scripts/
+notebooks/
   preprocess.py               [A] ortak load_inputs(), cv_splits(), build_preprocessor()
   02_feature_selection.py     [C] özellik seçimi + RQ1 deneyi
   05_extension.py             [C] E1 Jaccard analizi
@@ -34,8 +34,8 @@ report/C_sections_draft.md    [C] rapor bölümleri taslağı (İngilizce) + sla
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install pandas scikit-learn matplotlib
-.venv/bin/python scripts/02_feature_selection.py   # ~3 dk
-.venv/bin/python scripts/05_extension.py           # birkaç saniye
+.venv/bin/python notebooks/02_feature_selection.py   # ~3 dk
+.venv/bin/python notebooks/05_extension.py           # birkaç saniye
 ```
 
 Önce 02, sonra 05 çalıştırılmalı, çünkü 05 `data/feature_sets.json` dosyasını okur. Script'ler hangi klasörden
@@ -45,18 +45,7 @@ Dosyalar `# %%` hücrelerine bölünmüştür; VS Code'da hücre hücre de çal�
 
 ## Fonksiyonlar
 
-**`scripts/preprocess.py` (A)**
-
-| Fonksiyon | Ne yapar |
-|---|---|
-| `load_inputs(data_dir, drop_subgroup, drop_identical_duplicates)` | Temiz veriyi ve fold'ları okur; `X, y, folds, ftypes` döndürür |
-| `cv_splits(folds_df)` | `folds.csv`'ye göre her fold için `(fold, (train_idx, test_idx))` üretir |
-| `build_preprocessor(ftypes, encoding, scale, ...)` | Eğitilmemiş ön işleme Pipeline'ı: medyan/mod doldurma, ordinal veya one-hot, isteğe bağlı ölçekleme |
-| `split_feature_types(X)` | ≤ 12 farklı değeri olan sütunları kategorik, diğerlerini sayısal sayar |
-| `convert_special_codes(df)` | 90/95/96/99 gibi özel cevap kodlarını NaN yapar |
-| `StructuralNAFiller` | Yaş grubuna sorulmayan sorulardaki boşlukları −1 ("uygulanamaz") ile doldurur |
-
-**`scripts/02_feature_selection.py` (C)**
+**`notebooks/02_feature_selection.py` (c)**
 
 | Fonksiyon | Ne yapar |
 |---|---|
@@ -68,7 +57,7 @@ Dosyalar `# %%` hücrelerine bölünmüştür; VS Code'da hücre hücre de çal�
 | `run(cols, tr, te, model_name)` | Verilen değişkenlerle modeli eğitir, test fold'unda F1 ve AUC döndürür |
 | `cluster_scores(cols, tr, n_clusters)` | K-Means çalıştırır, Silhouette ve Davies–Bouldin döndürür |
 
-**`scripts/05_extension.py` (C)**
+**`notebooks/05_extension.py` (c)**
 
 | Fonksiyon | Ne yapar |
 |---|---|
