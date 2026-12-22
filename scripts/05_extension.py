@@ -101,7 +101,7 @@ print(between.pivot(index="pair", columns="k", values="jaccard_mean").round(3).t
 
 # %%
 txt = subprocess.run(["pdftotext", "-layout", str(ROOT / "pdfs" / "Complete Variable Names.pdf"), "-"],
-                     capture_output=True, text=True).stdout
+                     capture_output=True, text=True, encoding="utf-8").stdout
 DOMAIN, cur = {}, None
 for line in txt.splitlines():
     m = re.match(r"\s*(.+?)\s{2,}(\w+_23)\s{2,}(.*)", line)
