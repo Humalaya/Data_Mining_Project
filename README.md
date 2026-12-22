@@ -10,7 +10,7 @@ Görev dağılımı: `pdfs/CENG464 Proje Gorev Dagilimi 4 Kisi (1).pdf`.
 ## Klasör yapısı
 
 > **Repoda olmayan:** `pdfs/` (proje belgeleri + ham veri) git'e eklenmedi. Repoyu indirdikten sonra proje
-> belgelerini `pdfs/` klasörüne koyun; `05_extension` notebook'u `pdfs/Complete Variable Names.pdf` dosyasını okur.
+> belgelerini `pdfs/` klasörüne koyun; `05_extension.py` `pdfs/Complete Variable Names.pdf` dosyasını okur.
 
 ```
 pdfs/                         [git dışı] ham veri ve proje belgeleri (görev dağılımı, değişken isimleri, rapor şablonu)
@@ -18,10 +18,10 @@ data/
   nsch_clean_v2.csv           [A] temiz veri (1978 × 784)
   folds.csv                   [A] sabit 5 katlı tabakalı CV fold'ları (seed 42)
   feature_sets.json           [C] B ve D için seçilen değişken setleri
-notebooks/
+scripts/
   preprocess.py               [A] ortak load_inputs(), cv_splits(), build_preprocessor()
-  02_feature_selection.ipynb  [C] özellik seçimi + RQ1 deneyi
-  05_extension.ipynb          [C] E1 Jaccard analizi
+  02_feature_selection.py     [C] özellik seçimi + RQ1 deneyi
+  05_extension.py             [C] E1 Jaccard analizi
 tables/
   variable_audit.csv          [A] değişken denetimi (exclusion, alt grup, kopya sütunlar)
   C_*.csv                     [C] sonuç tabloları
@@ -33,14 +33,47 @@ report/C_sections_draft.md    [C] rapor bölümleri taslağı (İngilizce) + sla
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install pandas scikit-learn matplotlib nbconvert ipykernel
-cd notebooks
-../.venv/bin/jupyter nbconvert --to notebook --execute --inplace 02_feature_selection.ipynb   # ~3 dk
-../.venv/bin/jupyter nbconvert --to notebook --execute --inplace 05_extension.ipynb          # birkaç saniye
+.venv/bin/pip install pandas scikit-learn matplotlib
+.venv/bin/python scripts/02_feature_selection.py   # ~3 dk
+.venv/bin/python scripts/05_extension.py           # birkaç saniye
 ```
 
-Önce 02, sonra 05 çalıştırılmalı, çünkü 05 `data/feature_sets.json` dosyasını okur. Bu iki notebook scikit-learn 1.10 ile test edildi.
+Önce 02, sonra 05 çalıştırılmalı, çünkü 05 `data/feature_sets.json` dosyasını okur. Script'ler hangi klasörden
+çalıştırılırsa çalıştırılsın proje köküne göre okur/yazar. Şekiller `figures/`, tablolar `tables/` içine kaydedilir.
+Dosyalar `# %%` hücrelerine bölünmüştür; VS Code'da hücre hücre de çalıştırılabilir. scikit-learn 1.10 ile test edildi.
 05, değişken alanlarını okumak için `pdftotext` (poppler-utils) kullanır.
+
+## Fonksiyonlar
+
+**`scripts/preprocess.py` (A)**
+
+| Fonksiyon | Ne yapar |
+|---|---|
+| `load_inputs(data_dir, drop_subgroup, drop_identical_duplicates)` | Temiz veriyi ve fold'ları okur; `X, y, folds, ftypes` döndürür |
+| `cv_splits(folds_df)` | `folds.csv`'ye göre her fold için `(fold, (train_idx, test_idx))` üretir |
+| `build_preprocessor(ftypes, encoding, scale, ...)` | Eğitilmemiş ön işleme Pipeline'ı: medyan/mod doldurma, ordinal veya one-hot, isteğe bağlı ölçekleme |
+| `split_feature_types(X)` | ≤ 12 farklı değeri olan sütunları kategorik, diğerlerini sayısal sayar |
+| `convert_special_codes(df)` | 90/95/96/99 gibi özel cevap kodlarını NaN yapar |
+| `StructuralNAFiller` | Yaş grubuna sorulmayan sorulardaki boşlukları −1 ("uygulanamaz") ile doldurur |
+
+**`scripts/02_feature_selection.py` (C)**
+
+| Fonksiyon | Ne yapar |
+|---|---|
+| `impute(Xtr)` | A'nın preprocessor'ını eğitim fold'una fit edip doldurulmuş veriyi döndürür |
+| `rank_mi(Z, ytr)` | Değişkenleri Mutual Information'a göre sıralar |
+| `rank_l1(Z, ytr)` | Değişkenleri Lasso yolundaki giriş sırasına göre sıralar |
+| `rank_rf(Z, ytr)` | Değişkenleri Random Forest önemine göre sıralar |
+| `sub_types(cols)` | `ftypes`'ı seçilen sütunlarla sınırlar |
+| `run(cols, tr, te, model_name)` | Verilen değişkenlerle modeli eğitir, test fold'unda F1 ve AUC döndürür |
+| `cluster_scores(cols, tr, n_clusters)` | K-Means çalıştırır, Silhouette ve Davies–Bouldin döndürür |
+
+**`scripts/05_extension.py` (C)**
+
+| Fonksiyon | Ne yapar |
+|---|---|
+| `jaccard(a, b)` | İki değişken setinin Jaccard indeksi |
+| `domain(v)` | Değişkenin NSCH alanını ve açıklamasını döndürür |
 
 ## `feature_sets.json` formatı (B ve D için)
 
