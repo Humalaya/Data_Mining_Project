@@ -18,7 +18,7 @@ data/
   nsch_clean_v2.csv           [A] temiz veri (1978 × 784)
   folds.csv                   [A] sabit 5 katlı tabakalı CV fold'ları (seed 42)
   feature_sets.json           [C] B ve D için seçilen değişken setleri
-notebooks/
+scripts/
   preprocess.py               [A] ortak load_inputs(), cv_splits(), build_preprocessor()
   02_feature_selection.py     [C] özellik seçimi + RQ1 deneyi
   05_extension.py             [C] E1 Jaccard analizi
@@ -29,23 +29,74 @@ figures/C_*.png               [C] şekiller (300 dpi)
 report/C_sections_draft.md    [C] rapor bölümleri taslağı (İngilizce) + slayt planı
 ```
 
-## Çalıştırma
+## Çalıştırma (Windows)
+
+**0. Gerekenler.** Bunlar sadece bir kez kurulur.
+
+- **Python 3:** https://www.python.org/downloads/ adresinden indir. Kurulumun ilk ekranında
+  **"Add python.exe to PATH"** kutusunu işaretle.
+- **pdftotext:** sadece `05_extension.py` için gerekir.
+  1. https://github.com/oschwartz10612/poppler-windows/releases adresinden son `Release-xx.zip` dosyasını indir.
+  2. Zip'i örneğin `C:\poppler` klasörüne çıkar.
+  3. Başlat menüsünde "ortam değişkenleri" diye ara. **Path** değişkenine `C:\poppler\Library\bin` yolunu ekle.
+  4. Yeni bir terminal açıp `pdftotext -v` komutunu yaz. Bir sürüm numarası çıkıyorsa kurulum tamamdır.
+- **Proje belgeleri:** repoda `pdfs/` klasörü yok. Proje klasöründe `pdfs` adında bir klasör aç ve
+  `Complete Variable Names.pdf` dosyasını içine koy.
+
+**1. Terminali aç.** Proje klasörüne gir, adres çubuğuna `powershell` yaz ve Enter'a bas.
+
+**2. Sanal ortamı (venv) kur.** Bu sadece ilk seferde yapılır:
+
+```powershell
+python -m venv .venv
+```
+
+Bu komut proje klasöründe `.venv` adında bir klasör açar. Paketler bilgisayarın geneline değil, bu klasörün içine kurulur.
+
+**3. Sanal ortamı aç.** Bunu her yeni terminalde tekrarla:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+"running scripts is disabled on this system" hatası çıkarsa önce şu komutu bir kez çalıştır, sonra yukarıdaki satırı tekrarla:
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+```
+
+Satırın başında `(.venv)` görünüyorsa sanal ortam açıktır.
+
+**4. Paketleri yükle.** Bu da sadece ilk seferde yapılır:
+
+```powershell
+pip install pandas scikit-learn matplotlib
+```
+
+**5. Script'leri çalıştır:**
+
+```powershell
+python scripts\02_feature_selection.py     # yaklaşık 3 dk
+python scripts\05_extension.py             # birkaç saniye
+```
+
+- Önce 02'yi, sonra 05'i çalıştır, çünkü 05 02'nin ürettiği dosyayı kullanır.
+- Sonuçlar `tables\` ve `figures\` klasörlerine kaydedilir.
+
+**Linux / macOS kullanıyorsan** aynı adımları şu komutlarla yap
+(pdftotext için Ubuntu'da `sudo apt install poppler-utils`, macOS'ta `brew install poppler`):
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install pandas scikit-learn matplotlib
-.venv/bin/python notebooks/02_feature_selection.py   # ~3 dk
-.venv/bin/python notebooks/05_extension.py           # birkaç saniye
+source .venv/bin/activate        # fish kabuğunda: source .venv/bin/activate.fish
+pip install pandas scikit-learn matplotlib
+python scripts/02_feature_selection.py
+python scripts/05_extension.py
 ```
-
-Önce 02, sonra 05 çalıştırılmalı, çünkü 05 `data/feature_sets.json` dosyasını okur. Script'ler hangi klasörden
-çalıştırılırsa çalıştırılsın proje köküne göre okur/yazar. Şekiller `figures/`, tablolar `tables/` içine kaydedilir.
-Dosyalar `# %%` hücrelerine bölünmüştür; VS Code'da hücre hücre de çalıştırılabilir. scikit-learn 1.10 ile test edildi.
-05, değişken alanlarını okumak için `pdftotext` (poppler-utils) kullanır.
 
 ## Fonksiyonlar
 
-**`notebooks/02_feature_selection.py` (c)**
+**`scripts/02_feature_selection.py` (c)**
 
 | Fonksiyon | Ne yapar |
 |---|---|
@@ -57,7 +108,7 @@ Dosyalar `# %%` hücrelerine bölünmüştür; VS Code'da hücre hücre de çal�
 | `run(cols, tr, te, model_name)` | Verilen değişkenlerle modeli eğitir, test fold'unda F1 ve AUC döndürür |
 | `cluster_scores(cols, tr, n_clusters)` | K-Means çalıştırır, Silhouette ve Davies–Bouldin döndürür |
 
-**`notebooks/05_extension.py` (c)**
+**`scripts/05_extension.py` (c)**
 
 | Fonksiyon | Ne yapar |
 |---|---|
