@@ -10,7 +10,6 @@
 #    (selected in ≥ 80 % of the 15 technique × fold sets), with their domain.
 #
 # Reference: the expected Jaccard of two *random* k-subsets of p variables is ≈ k / (2p − k).
-#
 # J(A, B) = |A ∩ B| / |A ∪ B|
 
 # %%
