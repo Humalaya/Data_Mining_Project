@@ -10,7 +10,6 @@
 #   preprocessing that Person A defined (`preprocess.py`: median / mode imputation fitted on the training fold only).
 # * Output: `data/feature_sets.json` → `{technique: {k: {fold: [variables]}}}` for Persons B and D.
 # * Then: full set vs. reduced sets with the same folds (classification F1 / ROC AUC, clustering Silhouette / Davies–Bouldin).
-#
 # random_state = 42 everywhere.
 
 # %%
