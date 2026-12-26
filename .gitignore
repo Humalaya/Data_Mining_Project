@@ -1,0 +1,15 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Secrets & local IDE / OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.~lock.*
+*.tmp
