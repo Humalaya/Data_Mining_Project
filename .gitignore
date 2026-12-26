@@ -13,11 +13,9 @@ __pycache__/
 *$py.class
 .ipynb_checkpoints/
 
-# Local docs, archives, and OS clutter
+# Local docs and OS clutter
 docs/
 pdfs/
-submission/
-*.zip
 .DS_Store
 Thumbs.db
 ~$*
