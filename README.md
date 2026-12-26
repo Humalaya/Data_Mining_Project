@@ -1,4 +1,4 @@
-# CENG 464 Term Project — Unified Multi-Contributor Pipeline (A + B + C + D)
+# CENG 464 Term Project — Unified Multi-Contributor Pipeline
 
 End-to-end, leak-free Data Mining analytical prototype predicting child flourishing (`flourishing_all4`) on the 2023 National Survey of Children's Health (NSCH) across **Core Research Question 1 (RQ1)** and **Extension E1 (Jaccard Selection Stability)**.
 
