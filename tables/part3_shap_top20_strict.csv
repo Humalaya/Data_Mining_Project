@@ -1,0 +1,26 @@
+variable,mean_abs_shap,direction_corr,domain,full_measure_label
+GRADES,0.38002,-0.80152,Community and School Activities,Child's overall academic grades in school
+MEDB10ScrQ5_23,0.28669,0.98804,Emotional and Mental Health,"Indicator 2.10: Mental, emotional, developmental, or behavioral problems, age 3-17 years"
+K8Q21,0.27375,-0.96274,Family Health and Activities,How well parent and child can share ideas or talk about things that really matter
+K8Q31,0.23224,-0.92557,Family Health and Activities,Child is much harder to care for than most children same age
+MakeFriend_23,0.20794,-0.97651,Emotional and Mental Health,"Indicator 2.6: Making and keeping friends, age 6-17 years"
+K8Q32,0.19191,-0.91472,Family Health and Activities,Child does things that really bother parent a lot
+K7Q70_R,0.17285,0.9534,Emotional and Mental Health,Child argues too much
+ScreenTime_23,0.13473,-0.86143,Family Health and Activities,"Indicator 6.10: Time spent in front of TV, computer, phone or electronic device"
+K2Q01_D,0.10973,-0.89595,"Physical, Oral Health and Functional Status",Condition of child's teeth
+MEMORYCOND,0.10578,0.97323,"Physical, Oral Health and Functional Status","Serious difficulty concentrating, remembering, or making decisions"
+HOPEFUL,0.07892,-0.94149,Family Health and Activities,Family resilience: stays hopeful even in difficult times
+K2Q34A,0.07718,0.9798,Emotional and Mental Health,Ever told child has behavioral or conduct problems
+bullied_23,0.07555,-0.87355,Emotional and Mental Health,"Indicator 2.2: Bullied, age 6-17 years"
+K8Q30,0.06783,-0.93938,Family Health and Activities,How well parent feels they are handling day-to-day demands of raising children
+A1_MENTHEALTH,0.06697,-0.87998,Family Health and Activities,Mental or emotional health status of Adult 1
+BEDTIME,0.06601,-0.80998,Family Health and Activities,How often child goes to bed at about the same time on weeknights
+K8Q34,0.06599,-0.88928,Family Health and Activities,How often parent felt angry with child in past month
+ENGAGE_PICKY,0.06499,0.93307,"Physical, Oral Health and Functional Status",Eating concern: child is a picky eater / limited variety
+K7Q04R_R,0.06474,-0.90203,Community and School Activities,Times school contacted parent about problems child was having
+BULLY,0.0545,-0.90914,Emotional and Mental Health,"How often child bullied others, picked on them, or excluded them"
+ADHDSev_23,0.05273,-0.89357,Emotional and Mental Health,NSCH 2023 mental/behavioral condition or severity (ADHDSev_23)
+MotherHSt_23,0.05154,-0.91756,Family Health and Activities,Indicator 6.3: Overall health status of mother
+DrCommR_23,0.04067,0.55343,Health Care Access and Activities,NSCH 2023 shared decision-making / provider communication (DrCommR_23)
+K4Q22_R,0.03948,0.88242,Health Care Access and Activities,Received treatment or counseling from a mental health professional
+MedRiskct_23,0.03854,-0.69823,Whole Child Risk Index,NSCH 2023 risk index indicator (MedRiskct_23)

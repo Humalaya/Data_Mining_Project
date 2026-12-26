@@ -1,0 +1,10 @@
+variable,times_selected,share_of_sets,domain,label,in_all_sets
+GRADES,20,1.0,Community and School Activities,Child's grades in school,True
+K7Q04R_R,20,1.0,Community and School Activities,Times school contacted family about problems,True
+K7Q70_R,20,1.0,Emotional and Mental Health,Child argues too much,True
+K8Q21,20,1.0,Family Health and Activities,Parent-child share ideas,True
+MEDB10ScrQ5_23,20,1.0,Emotional and Mental Health,"Mental, emotional, developmental or behavioral (MEDB) problem",True
+MEMORYCOND,20,1.0,"Physical, Oral Health and Functional Status",Difficulty concentrating/remembering/deciding,True
+MakeFriend_23,20,1.0,Emotional and Mental Health,Difficulty making or keeping friends compared to peers,True
+MedRiskct_23,20,1.0,Whole Child Risk Index,Count of medical/health risks,True
+bullied_23,20,1.0,Emotional and Mental Health,"Child was bullied, picked on, or excluded by other children",True

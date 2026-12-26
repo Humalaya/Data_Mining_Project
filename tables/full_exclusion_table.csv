@@ -1,0 +1,39 @@
+variable,domain,label,exclusion_category,reason,missing_pct_after_codes,univariate_auc_nonnull
+child_id,Identifier,Unique child record identifier (row index),ID,Row identifier (child_id); non-predictive,0.0,
+AutismInd_23,Emotional and Mental Health,"Indicator 2.8: Prevalence of autism/ASD, age 3-17 years",constant,Zero-variance / constant column after special-code conversion (n_unique=1),4.25,
+FRSTSOLIDS_DAY_S,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (FRSTSOLIDS_DAY_S),constant,Zero-variance / constant column after special-code conversion (n_unique=1),98.94,
+K6Q13A,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (K6Q13A),constant,Zero-variance / constant column after special-code conversion (n_unique=1),99.75,
+K6Q13B,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (K6Q13B),constant,Zero-variance / constant column after special-code conversion (n_unique=1),99.75,
+MEDB10ScrQ5_23,Emotional and Mental Health,"Indicator 2.10: Mental, emotional, developmental, or behavioral problems, age 3-17 years",constant,Zero-variance / constant column after special-code conversion (n_unique=1),4.25,
+YEAR,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (YEAR),constant,Zero-variance / constant column after special-code conversion (n_unique=1),0.0,
+autism_23,Emotional and Mental Health,NSCH 2023 mental/behavioral condition or severity (autism_23),constant,Zero-variance / constant column after special-code conversion (n_unique=1),4.25,
+ASDDrType_23,Emotional and Mental Health,"Indicator 2.8e: Type of doctor or provider first to tell child had autism/ASD, age 3-17 years",hidden-proxy,Hidden target-proxy / cohort artifact in full dataset: codes 3/4/5 have 0.00% flourishing (856/856 non-flourishing) vs. 85-89% on codes 1/2 -> univariate AUC=0.9361,5.76,0.9361
+K6Q71_R,Mandatory Exclusion (Target Item),Child shows interest and curiosity in learning new things (target component),mandatory,Mandatory exclusion: direct target component or explicitly excluded item,0.66,0.5516
+K7Q82_R,Mandatory Exclusion (Target Item),Child cares about doing well in school (target component),mandatory,Mandatory exclusion: direct target component or explicitly excluded item,28.21,0.5381
+K7Q83_R,Mandatory Exclusion (Target Item),Child does all required homework (target-proximal mandatory exclusion),mandatory,Mandatory exclusion: direct target component or explicitly excluded item,28.46,0.565
+K7Q84_R,Mandatory Exclusion (Target Item),Child works to finish tasks they start (target component),mandatory,Mandatory exclusion: direct target component or explicitly excluded item,28.01,0.5431
+K7Q85_R,Mandatory Exclusion (Target Item),Child stays calm and in control when faced with a challenge (target component),mandatory,Mandatory exclusion: direct target component or explicitly excluded item,27.96,0.5273
+FIPSST,Survey Design,State FIPS geographic code,survey-design,Mandatory exclusion: survey weight / sampling design / geographic code,0.0,0.5082
+FWC,Survey Design,Final child-level survey weight (NSCH complex sampling),survey-design,Mandatory exclusion: survey weight / sampling design / geographic code,0.0,0.5055
+STRATUM,Survey Design,Sampling stratum identifier,survey-design,Mandatory exclusion: survey weight / sampling design / geographic code,0.0,0.5028
+K6Q70_R,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (K6Q70_R),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),72.85,0.5014
+K6Q72_R,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (K6Q72_R),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),72.95,0.5149
+K6Q73_R,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (K6Q73_R),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),73.0,0.5378
+SchlEngage_23,Community and School Activities,"Indicator 5.2: School engagement, age 6-17 years",target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),27.96,0.5389
+cares_23,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (cares_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),28.21,0.5381
+curious0to5_23,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (curious0to5_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),73.0,0.5363
+curious6to17_23,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (curious6to17_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),27.76,0.5554
+finishes_23,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (finishes_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),28.01,0.5431
+flourish6mto17_23,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (flourish6mto17_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),0.66,0.5469
+flrish0to5_23,Emotional and Mental Health,"Indicator 2.3: Flourishing for young children, age 6 months-5 years",target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),72.9,0.5526
+flrish6to17_23,Emotional and Mental Health,"Indicator 2.4: Flourishing for children and adolescents, age 6-17 years",target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),27.76,0.5411
+flrsh0to5ct,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (flrsh0to5ct),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),72.9,0.5527
+flrsh6to17ct,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (flrsh6to17ct),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),27.76,0.5672
+homework_23,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (homework_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),28.46,0.565
+nomFlrish6mto5_23,National Outcome Measures,"NOM: Flourishing for young children, age 6 months-5 years",target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),72.9,0.561
+nomFlrish6to17CSHCN_23,National Outcome Measures,"NOM: Flourishing, children with special health care needs, age 6-17 years",target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),31.8,0.5034
+nomFlrish6to17_23,National Outcome Measures,"NOM: Flourishing for children and adolescents, age 6-17 years",target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),27.76,0.5163
+resil0to5_23,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (resil0to5_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),73.1,0.537
+resil6to17_23,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (resil6to17_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),27.96,0.5273
+smile_23,Emotional and Mental Health,NSCH 2023 flourishing item/count derivative (smile_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),73.05,0.5142
+tender_23,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (tender_23),target-derived,Target-proximal flourishing or school-engagement derived variable (leakage),72.95,0.5014
