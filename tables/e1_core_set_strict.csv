@@ -1,0 +1,31 @@
+variable,times_selected_k50,share_k50,in_all_20_k50,in_stable_80_k50,times_selected_k25,MI_folds,L1LR_folds,RF_folds,LGBM_folds,domain,label
+GRADES,20,1.0,True,True,20,5,5,5,5,Community and School Activities,Child's overall academic grades in school
+MEDB10ScrQ5_23,20,1.0,True,True,20,5,5,5,5,Emotional and Mental Health,"Indicator 2.10: Mental, emotional, developmental, or behavioral problems, age 3-17 years"
+MakeFriend_23,20,1.0,True,True,20,5,5,5,5,Emotional and Mental Health,"Indicator 2.6: Making and keeping friends, age 6-17 years"
+MedRiskct_23,20,1.0,True,True,20,5,5,5,5,Whole Child Risk Index,NSCH 2023 risk index indicator (MedRiskct_23)
+K7Q70_R,20,1.0,True,True,15,5,5,5,5,Emotional and Mental Health,Child argues too much
+K8Q21,20,1.0,True,True,15,5,5,5,5,Family Health and Activities,How well parent and child can share ideas or talk about things that really matter
+MEMORYCOND,20,1.0,True,True,15,5,5,5,5,"Physical, Oral Health and Functional Status","Serious difficulty concentrating, remembering, or making decisions"
+bullied_23,20,1.0,True,True,15,5,5,5,5,Emotional and Mental Health,"Indicator 2.2: Bullied, age 6-17 years"
+K7Q04R_R,20,1.0,True,True,12,5,5,5,5,Community and School Activities,Times school contacted parent about problems child was having
+A1_MENTHEALTH,15,0.75,False,False,15,0,5,5,5,Family Health and Activities,Mental or emotional health status of Adult 1
+DiffCare_23,15,0.75,False,False,15,5,5,5,0,"Physical, Oral Health and Functional Status",Functional difficulty indicator (DiffCare_23)
+K2Q01_D,15,0.75,False,False,15,0,5,5,5,"Physical, Oral Health and Functional Status",Condition of child's teeth
+K8Q31,15,0.75,False,False,15,5,0,5,5,Family Health and Activities,Child is much harder to care for than most children same age
+K8Q32,15,0.75,False,False,15,5,0,5,5,Family Health and Activities,Child does things that really bother parent a lot
+RiskCombo_23,15,0.75,False,False,15,5,0,5,5,Whole Child Risk Index,nan
+ScreenTime_23,15,0.75,False,False,15,0,5,5,5,Family Health and Activities,"Indicator 6.10: Time spent in front of TV, computer, phone or electronic device"
+ShareIdeas_23,15,0.75,False,False,15,5,5,5,0,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (ShareIdeas_23)
+bother_23,15,0.75,False,False,15,5,5,5,0,Family Health and Activities,NSCH 2023 family resilience / parenting indicator (bother_23)
+SC_K2Q22,15,0.75,False,False,14,5,5,5,0,Emotional and Mental Health,CSHCN Screener: has emotional/developmental/behavioral problem needing treatment
+CondCnt_23,15,0.75,False,False,10,5,0,5,5,"Physical, Oral Health and Functional Status",NSCH 2023 physical health / eating indicator (CondCnt_23)
+K8Q34,15,0.75,False,False,10,5,0,5,5,Family Health and Activities,How often parent felt angry with child in past month
+MedRisk2more_23,15,0.75,False,False,10,5,5,5,0,Whole Child Risk Index,NSCH 2023 risk index indicator (MedRisk2more_23)
+WCRIdomains_23,15,0.75,False,False,10,5,5,5,0,Whole Child Risk Index,nan
+angry_23,15,0.75,False,False,10,5,5,5,0,Family Health and Activities,NSCH 2023 family resilience / parenting indicator (angry_23)
+K2Q34A,15,0.75,False,False,7,5,5,0,5,Emotional and Mental Health,Ever told child has behavioral or conduct problems
+K8Q30,15,0.75,False,False,5,5,0,5,5,Family Health and Activities,How well parent feels they are handling day-to-day demands of raising children
+ParCoping_23,15,0.75,False,False,5,5,5,5,0,Family Health and Activities,Indicator 6.16: Coping with daily demands of raising children
+K4Q22_R,15,0.75,False,False,3,5,5,0,5,Health Care Access and Activities,Received treatment or counseling from a mental health professional
+A2_MENTHEALTH,15,0.75,False,False,2,0,5,5,5,Family Health and Activities,Mental or emotional health status of Adult 2
+ADHDSev_23,15,0.75,False,False,2,5,5,0,5,Emotional and Mental Health,NSCH 2023 mental/behavioral condition or severity (ADHDSev_23)

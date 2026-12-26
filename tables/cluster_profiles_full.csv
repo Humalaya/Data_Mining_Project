@@ -1,0 +1,4 @@
+cluster,profile_label,size,pct_of_sample,flourishing_rate_pct,z_FORMTYPE,z_SC_AGE_YEARS,z_BIRTH_YR,z_TOTAGE_0_5,z_K6Q60_R,z_age5_23,z_GRADES,z_CountToR_23,z_RECOGBEGIN,z_OutdrsWkend_23,z_K7Q04R_R,z_WAITFORTURN,z_COUNTTO_R,z_NAMEEMOTIONS
+0,C0: High-Risk / Complex Needs,740,37.41,39.32,0.512,0.445,-0.426,-0.433,0.402,0.407,-0.131,0.396,0.391,-0.382,0.622,0.378,0.378,0.374
+1,C1: Moderate Strain / Mixed Profile,528,26.69,49.43,-1.374,-1.218,1.193,1.183,-1.114,-1.112,0.938,-1.081,-1.074,1.047,-0.791,-1.032,-1.031,-1.028
+2,C2: Low-Risk / Thriving Profile,710,35.89,50.99,0.489,0.442,-0.444,-0.428,0.409,0.403,-0.561,0.391,0.391,-0.38,-0.06,0.374,0.372,0.374

@@ -1,0 +1,23 @@
+# Environments & secrets
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Local docs, archives, and OS clutter
+docs/
+pdfs/
+submission/
+*.zip
+.DS_Store
+Thumbs.db
+~$*

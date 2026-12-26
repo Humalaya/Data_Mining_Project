@@ -1,0 +1,5 @@
+variable,domain,label,exclusion_category,reason,missing_pct_after_codes,univariate_auc_nonnull
+child_id,Identifier,Unique child record identifier (row index),ID,Row identifier (child_id); non-predictive,0.0,
+FIPSST,Survey Design,State FIPS geographic code,survey-design,Mandatory exclusion: survey weight / sampling design / geographic code,0.0,0.5109
+FWC,Survey Design,Final child-level survey weight (NSCH complex sampling),survey-design,Mandatory exclusion: survey weight / sampling design / geographic code,0.0,0.5188
+STRATUM,Survey Design,Sampling stratum identifier,survey-design,Mandatory exclusion: survey weight / sampling design / geographic code,0.0,0.501

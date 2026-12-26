@@ -1,0 +1,4 @@
+cluster,profile_label,size,pct_of_sample,flourishing_rate_pct,z_qualnum4_23,z_CondCnt_23,z_MedRiskct_23,z_MEMORYCOND,z_mhneeds_23,z_serve_23,z_mhealth_23,z_CSHCNComplex_23,z_SC_K2Q22,z_therapy_23,z_SC_K2Q13,z_DevDelay_23,z_func_23,z_CSHCNComplexExp_23
+0,C0: High-Risk / Complex Needs,3001,9.11,8.8,2.218,2.233,1.899,-1.996,-1.788,-1.891,-1.857,-1.668,-1.797,-1.946,-1.788,1.973,-1.941,-1.597
+1,C1: Moderate Strain / Mixed Profile,7595,23.06,37.55,0.694,0.505,0.928,-0.289,-0.978,-0.56,-0.586,-1.079,-0.61,-0.078,-0.602,-0.063,-0.03,-1.157
+2,C2: Low-Risk / Thriving Profile,22338,67.83,71.06,-0.534,-0.472,-0.571,0.366,0.573,0.444,0.449,0.591,0.449,0.288,0.445,-0.244,0.271,0.608

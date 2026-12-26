@@ -1,0 +1,22 @@
+dataset,feature_set,n_features,algorithm,CA_mean,F1_mean,GPS_mean,AUC_mean
+strict,Full Valid Set,132,Logistic Regression,0.778,0.8086,0.7704,0.8543
+strict,Full Valid Set,132,XGBoost (depth=3),0.7761,0.8059,0.7691,0.8551
+strict,Full Valid Set,132,LightGBM (leaves=15),0.7761,0.8052,0.7695,0.8541
+strict,k=25 Strict Core (20/20),4,Logistic Regression,0.7292,0.7676,0.7185,0.7886
+strict,k=25 Strict Core (20/20),4,XGBoost (depth=3),0.728,0.7647,0.7185,0.7894
+strict,k=25 Strict Core (20/20),4,LightGBM (leaves=15),0.7276,0.7629,0.719,0.7892
+strict,k=50 Strict Core (20/20),9,Logistic Regression,0.7598,0.7939,0.7508,0.832
+strict,k=50 Strict Core (20/20),9,XGBoost (depth=3),0.7595,0.7927,0.7511,0.8324
+strict,k=50 Strict Core (20/20),9,LightGBM (leaves=15),0.7592,0.792,0.751,0.8323
+strict,k=50 Stable Core (>=80%),9,Logistic Regression,0.7599,0.794,0.7509,0.832
+strict,k=50 Stable Core (>=80%),9,XGBoost (depth=3),0.76,0.7935,0.7513,0.8325
+strict,k=50 Stable Core (>=80%),9,LightGBM (leaves=15),0.7597,0.7926,0.7515,0.8323
+full,Full Valid Set,608,Logistic Regression,0.5647,0.5426,0.562,0.5895
+full,Full Valid Set,608,XGBoost (depth=3),0.6168,0.5951,0.6147,0.6524
+full,Full Valid Set,608,LightGBM (leaves=15),0.6097,0.5832,0.6068,0.6462
+full,k=50 Strict Core (20/20),3,Logistic Regression,0.594,0.6013,0.593,0.6475
+full,k=50 Strict Core (20/20),3,XGBoost (depth=3),0.5864,0.6032,0.5833,0.638
+full,k=50 Strict Core (20/20),3,LightGBM (leaves=15),0.5859,0.6032,0.5823,0.6395
+full,k=50 Stable Core (>=80%),9,Logistic Regression,0.6309,0.6228,0.6304,0.6833
+full,k=50 Stable Core (>=80%),9,XGBoost (depth=3),0.6294,0.6242,0.6289,0.6738
+full,k=50 Stable Core (>=80%),9,LightGBM (leaves=15),0.6304,0.6179,0.6294,0.668

@@ -1,0 +1,10 @@
+variable,times_selected_k50,share_k50,in_all_20_k50,in_stable_80_k50,times_selected_k25,MI_folds,L1LR_folds,RF_folds,LGBM_folds,domain,label
+K2Q30C,20,1.0,True,True,20,5,5,5,5,Emotional and Mental Health,Learning disability severity
+ASDAge_23,20,1.0,True,True,15,5,5,5,5,Emotional and Mental Health,"Indicator 2.8d: Age of diagnosis for autism/ASD, age 3-17 years"
+HCABILITY,20,1.0,True,True,15,5,5,5,5,"Physical, Oral Health and Functional Status",How often health conditions affect child's ability to do things
+K4Q22_R,19,0.95,False,True,17,5,5,5,4,Health Care Access and Activities,Received treatment or counseling from a mental health professional
+K2Q36C,18,0.9,False,True,18,5,3,5,5,Emotional and Mental Health,Developmental delay severity
+MentHCare_23,18,0.9,False,True,18,5,4,5,4,Health Care Access and Activities,"Indicator 4.4: Received mental health care, age 3-17 years"
+A1_SEX,18,0.9,False,True,10,5,5,3,5,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (A1_SEX)
+cntdiff,17,0.85,False,True,8,5,3,5,4,"Physical, Oral Health and Functional Status",Count of child functional difficulties
+SpEdAge_23,17,0.85,False,True,5,3,5,5,4,Community and School Activities,"Indicator 5.1a: Age started special education or early intervention plan, 1- 17 years"

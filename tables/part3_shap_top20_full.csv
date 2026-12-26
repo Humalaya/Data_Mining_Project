@@ -1,0 +1,26 @@
+variable,mean_abs_shap,direction_corr,domain,full_measure_label
+MentHCare_23,0.16702,0.93199,Health Care Access and Activities,"Indicator 4.4: Received mental health care, age 3-17 years"
+A1_SEX,0.16267,-0.90414,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (A1_SEX)
+ASDAge_23,0.15979,-0.86921,Emotional and Mental Health,"Indicator 2.8d: Age of diagnosis for autism/ASD, age 3-17 years"
+K2Q30C,0.13585,-0.66119,Emotional and Mental Health,Learning disability severity
+K4Q22_R,0.13243,0.89868,Health Care Access and Activities,Received treatment or counseling from a mental health professional
+K2Q36C,0.11684,-0.66832,Emotional and Mental Health,Developmental delay severity
+A1_GRADE,0.07136,-0.90905,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (A1_GRADE)
+IntDisSev_23,0.06258,-0.91373,Emotional and Mental Health,NSCH 2023 mental/behavioral condition or severity (IntDisSev_23)
+hrsareg,0.06013,0.56614,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (hrsareg)
+DENTALSERV4,0.05722,0.87298,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (DENTALSERV4)
+K11Q43R,0.04913,-0.11273,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (K11Q43R)
+behavior_23,0.04833,-0.87325,Emotional and Mental Health,NSCH 2023 mental/behavioral condition or severity (behavior_23)
+BehavSev_23,0.04786,-0.79304,Emotional and Mental Health,NSCH 2023 mental/behavioral condition or severity (BehavSev_23)
+BIRTHWT_OZ_S,0.04629,-0.41909,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (BIRTHWT_OZ_S)
+npmFamCentCSHCN_23,0.04625,-0.6324,National Performance Measures,"NPM: Family centered care, children with special health care needs"
+HCABILITY,0.04461,-0.85491,"Physical, Oral Health and Functional Status",How often health conditions affect child's ability to do things
+SESPLANYR,0.04415,-0.61042,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (SESPLANYR)
+K8Q11,0.04385,0.77071,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (K8Q11)
+HOURSLEEP05,0.04372,-0.46961,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (HOURSLEEP05)
+WEIGHT,0.04201,-0.12562,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (WEIGHT)
+A1_AGE,0.04057,0.06779,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (A1_AGE)
+ARRANGEHC,0.04022,-0.75385,Family Health and Activities,Hours per week family spent arranging or coordinating child's health care
+DiffCare_23,0.04006,-0.68592,"Physical, Oral Health and Functional Status",Functional difficulty indicator (DiffCare_23)
+SpEdAge_23,0.03678,-0.79438,Community and School Activities,"Indicator 5.1a: Age started special education or early intervention plan, 1- 17 years"
+K4Q37,0.03632,-0.37176,NSCH 2023 Survey Item,NSCH 2023 questionnaire variable (K4Q37)
