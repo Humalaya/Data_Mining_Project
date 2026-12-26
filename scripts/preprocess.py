@@ -29,8 +29,8 @@ SEED = 42
 TARGET = "flourishing_all4"
 ID_COL = "child_id"
 AGE_COL = "SC_AGE_YEARS"
-CLEAN_FILE = "nsch_clean_v2.csv"
-FOLDS_FILE = "folds.csv"
+CLEAN_FILE = "nsch_clean_v3.csv"   # v3 = strict NSCH extract, written by 01_preprocessing.py (v2: 1978-row extract)
+FOLDS_FILE = "folds_v3.csv"
 
 # ---- special response codes -------------------------------------------------
 NARROW_CODES = {90, 95, 96, 99}                       # valid answers are small integers

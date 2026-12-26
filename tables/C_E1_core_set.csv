@@ -1,9 +1,19 @@
 variable,times_selected,share_of_sets,domain,label,in_all_sets
-ASDAge_23,15,1.0,Emotional and Mental Health,"Indicator 2.8d: Age of diagnosis for autism/ASD, age 3-17 years",True
-HCABILITY,15,1.0,"Physical, Oral Health and Functional Status",How often health conditions affect ability to do things,True
-K2Q30C,15,1.0,Emotional and Mental Health,Learning disability – severity,True
-K4Q22_R,15,1.0,Health Care Access and Activities,Received treatment or counselling from a mental health professional,True
-MentHCare_23,14,0.93,Health Care Access and Activities,"Indicator 4.4: Received mental health care, age 3-17 years",False
-SpEdAge_23,14,0.93,Community and School Activities,"Indicator 5.1a: Age started special education or early intervention plan, 1- 17 years",False
-cntdiff,14,0.93,"Physical, Oral Health and Functional Status",Count of functional difficulties,False
-K2Q36C,13,0.87,Emotional and Mental Health,Developmental delay – severity,False
+DiffCare_23,15,1.0,Family Health and Activities,Child is harder to care for (from K8Q31),True
+GRADES,15,1.0,Community and School Activities,Child's grades in school,True
+K7Q04R_R,15,1.0,Community and School Activities,Times school contacted family about problems,True
+K7Q70_R,15,1.0,Emotional and Mental Health,Child argues too much,True
+K8Q21,15,1.0,Family Health and Activities,Parent-child share ideas,True
+MEDB10ScrQ5_23,15,1.0,Emotional and Mental Health,"Indicator 2.10: Mental, emotional, developmental, or behavioral problems, age 3-17 years",True
+MEMORYCOND,15,1.0,"Physical, Oral Health and Functional Status",Difficulty concentrating/remembering/deciding,True
+MakeFriend_23,15,1.0,Emotional and Mental Health,"Indicator 2.6: Making and keeping friends, age 6-17 years",True
+MedRisk2more_23,15,1.0,Whole Child Risk Index,Two or more medical/health risks,True
+MedRiskct_23,15,1.0,Whole Child Risk Index,Count of medical/health risks,True
+ParCoping_23,15,1.0,Family Health and Activities,Indicator 6.16: Coping with daily demands of raising children,True
+SC_K2Q22,15,1.0,Emotional and Mental Health,CSHCN screener: emotional/developmental/behavioural problem,True
+ShareIdeas_23,15,1.0,Family Health and Activities,Parent-child share ideas (from K8Q21),True
+angry_23,15,1.0,Family Health and Activities,Parent felt angry with child (from K8Q34),True
+bother_23,15,1.0,Family Health and Activities,Child does things that bother parent (from K8Q32),True
+bullied_23,15,1.0,Emotional and Mental Health,"Indicator 2.2: Bullied, age 6-17 years",True
+K8Q34,14,0.93,Family Health and Activities,Parent felt angry with child,False
+WCRIdomains_23,14,0.93,Whole Child Risk Index,Whole Child Risk Index - domain count,False

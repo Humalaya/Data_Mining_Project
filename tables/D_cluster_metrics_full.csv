@@ -1,0 +1,4 @@
+algorithm,n_clusters,Silhouette,DaviesBouldin,CalinskiHarabasz,ARI,NMI
+KMeans,2,0.3331,1.8426,2055.694,0.1835,0.155
+Agglomerative,2,0.3355,1.8796,1730.9986,0.1349,0.1242
+GMM,2,0.2498,2.1523,1629.0412,0.1603,0.1114

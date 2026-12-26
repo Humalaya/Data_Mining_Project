@@ -1,0 +1,154 @@
+variable,excluded,exclusion_category,univariate_auc,n_unique,missing_rate,type
+FWC,True,mandatory / survey-design,,,,
+STRATUM,True,mandatory / survey-design,,,,
+FIPSST,True,mandatory / survey-design,,,,
+K8Q31,False,,0.2901,5.0,0.0102,categorical
+DiffCare_23,False,,0.2901,4.0,0.0102,categorical
+K8Q32,False,,0.285,5.0,0.0106,categorical
+bother_23,False,,0.2849,4.0,0.0106,categorical
+MedRiskct_23,False,,0.3017,5.0,0.0,categorical
+MEDB10ScrQ5_23,False,,0.6873,2.0,0.0,categorical
+CondCnt_23,False,,0.3091,16.0,0.0,numeric
+MedRisk2more_23,False,,0.309,3.0,0.0,categorical
+mhneeds_23,False,,0.6662,3.0,0.0,categorical
+RiskCombo_23,False,,0.3233,8.0,0.0125,categorical
+CSHCNComplexExp_23,False,,0.6757,4.0,0.0,categorical
+SC_K2Q22,False,,0.6416,2.0,0.0008,categorical
+qualnum4_23,False,,0.334,5.0,0.0,categorical
+CSHCNtype_23,False,,0.3499,5.0,0.0,categorical
+MakeFriend_23,False,,0.3378,3.0,0.0035,categorical
+MAKEFRIEND,True,identical duplicate,,3.0,0.0035,
+mhealth_23,False,,0.6354,2.0,0.0,categorical
+CSHCNComplex_23,False,,0.6613,3.0,0.0,categorical
+GRADES,False,,0.3255,6.0,0.005,categorical
+K8Q21,False,,0.328,4.0,0.0077,categorical
+ShareIdeas_23,False,,0.328,3.0,0.0077,categorical
+MEMORYCOND,False,,0.6192,2.0,0.0056,categorical
+DiffMem_23,True,identical duplicate,,2.0,0.0056,
+Cond2more_23,False,,0.3224,3.0,0.0,categorical
+WCRIdomains_23,False,,0.3103,4.0,0.0125,categorical
+MedRisk1more_23,False,,0.6668,2.0,0.0,categorical
+behavior_23,False,,0.3984,3.0,0.0033,categorical
+K2Q34A,False,,0.6023,2.0,0.0021,categorical
+ADHDSev_23,False,,0.3874,3.0,0.0108,categorical
+ADHDSevInd_23,True,identical duplicate,,3.0,0.0108,
+CSHCNExpanded_23,False,,0.6584,2.0,0.0,categorical
+ADHDBehTreat_23,False,,0.6124,3.0,0.0104,categorical
+ADHDind_23,False,,0.3852,3.0,0.0099,categorical
+ADHD_23,True,identical duplicate,,3.0,0.0099,
+CSHCN_23,False,,0.6495,2.0,0.0,categorical
+SC_CSHCN,True,identical duplicate,,2.0,0.0,
+K2Q31A,False,,0.6158,2.0,0.0078,categorical
+K7Q04R_R,False,,0.3636,3.0,0.0039,categorical
+ADHDMed_23,False,,0.6107,3.0,0.0107,categorical
+K8Q34,False,,0.3369,5.0,0.0121,categorical
+angry_23,False,,0.3369,4.0,0.0121,categorical
+K7Q70_R,False,,0.66,4.0,0.0017,categorical
+argue_23,True,identical duplicate,,4.0,0.0017,
+DailyAct_23,False,,0.3544,4.0,0.0062,categorical
+HCABILITY,False,,0.3548,5.0,0.0067,categorical
+BehavSev_23,False,,0.413,3.0,0.0035,categorical
+K4Q22_R,False,,0.6276,3.0,0.0039,categorical
+MentHCare_23,True,identical duplicate,,3.0,0.0039,
+SC_K2Q13,False,,0.6229,2.0,0.0008,categorical
+cntdiff,False,,0.3606,11.0,0.0013,categorical
+Diff2more_23,False,,0.3611,3.0,0.0013,categorical
+serve_23,False,,0.6156,2.0,0.0,categorical
+TOTCSHCN,False,,0.3544,5.0,0.0,categorical
+AnxietSev_23,False,,0.3934,3.0,0.0113,categorical
+bullied_23,False,,0.3584,5.0,0.004,categorical
+BULLIED_R,True,identical duplicate,,5.0,0.004,
+K8Q30,False,,0.3536,4.0,0.0075,categorical
+ParCoping_23,False,,0.3536,3.0,0.0075,categorical
+anxiety_23,False,,0.3914,3.0,0.0104,categorical
+MedEmotion_23,False,,0.599,2.0,0.0147,categorical
+K2Q33A,False,,0.6105,2.0,0.0058,categorical
+K4Q23,False,,0.5947,2.0,0.0156,categorical
+A1_MENTHEALTH,False,,0.3547,5.0,0.0288,categorical
+K2Q01,False,,0.3705,5.0,0.0022,categorical
+ParAggrav_23,False,,0.5632,2.0,0.0088,categorical
+RelHlthRiskct_23,False,,0.3825,5.0,0.0076,categorical
+RelHlthRisk2more_23,False,,0.3832,3.0,0.0076,categorical
+LearnSev_23,False,,0.4299,3.0,0.0064,categorical
+learning_23,False,,0.4281,3.0,0.0056,categorical
+K2Q30A,False,,0.5725,2.0,0.0043,categorical
+C4Q04,False,,0.3937,4.0,0.0051,categorical
+frustrated_23,False,,0.3937,3.0,0.0051,categorical
+K2Q01_D,False,,0.367,5.0,0.0019,categorical
+K6Q15,False,,0.5978,2.0,0.0027,categorical
+HOPEFUL,False,,0.3786,4.0,0.0298,categorical
+hopeful_23,False,,0.3785,3.0,0.0298,categorical
+SpEdAge_23,False,,0.404,4.0,0.0055,categorical
+DevDelay_23,False,,0.4383,3.0,0.0054,categorical
+SpEducPln_23,False,,0.5802,2.0,0.004,categorical
+STRENGTHS,False,,0.3832,4.0,0.0311,categorical
+strengths_23,False,,0.3832,3.0,0.0311,categorical
+MotherMH_23,False,,0.396,3.0,0.1211,categorical
+BULLY,False,,0.4151,5.0,0.0036,categorical
+bully_23,True,identical duplicate,,5.0,0.0036,
+TOTNONSHCN,False,,0.6139,5.0,0.0,categorical
+K2Q36A,False,,0.5621,2.0,0.0044,categorical
+therapy_23,False,,0.562,2.0,0.0,categorical
+ACEct_23,False,,0.3914,11.0,0.009,categorical
+DevDelSev_23,False,,0.4488,3.0,0.0058,categorical
+A2_MENTHEALTH,False,,0.3818,5.0,0.197,categorical
+K4Q36,False,,0.5917,2.0,0.0263,categorical
+SC_K2Q16,False,,0.5589,2.0,0.0005,categorical
+func_23,False,,0.5566,2.0,0.0,categorical
+SpSerAge_23,False,,0.4091,4.0,0.0286,categorical
+rxmeds_23,False,,0.5926,2.0,0.0,categorical
+WKTOSOLVE,False,,0.39,4.0,0.0315,categorical
+WrkToSolve_23,False,,0.39,3.0,0.0315,categorical
+MotherHSt_23,False,,0.3988,2.0,0.1234,categorical
+SpecServ_23,False,,0.5663,2.0,0.0271,categorical
+ACE2more_23,False,,0.3945,3.0,0.009,categorical
+ENGAGE_PICKY,False,,0.5894,2.0,0.0047,categorical
+PickyEat_23,True,identical duplicate,,2.0,0.0047,
+depress_23,False,,0.4415,3.0,0.006,categorical
+ARRANGEHC,False,,0.5698,5.0,0.0048,categorical
+K2Q32A,False,,0.5592,2.0,0.0046,categorical
+SC_K2Q10,False,,0.5925,2.0,0.0007,categorical
+DepresSev_23,False,,0.4489,3.0,0.0062,categorical
+CtFamRes_23,False,,0.5738,5.0,0.0284,categorical
+SC_K2Q19,False,,0.5655,2.0,0.0007,categorical
+TALKABOUT,False,,0.3966,4.0,0.03,categorical
+TalkAbout_23,False,,0.3966,3.0,0.03,categorical
+FamResilience_23,False,,0.5733,3.0,0.0284,categorical
+TeethCond_23,False,,0.4154,3.0,0.0019,categorical
+RelHlthRisk1more_23,False,,0.601,2.0,0.0076,categorical
+FatherMH_23,False,,0.4343,3.0,0.2278,categorical
+ASDSevInd_23,False,,0.4607,3.0,0.006,categorical
+AutismSev_23,True,identical duplicate,,3.0,0.006,
+nomACE2more_23,False,,0.5788,2.0,0.009,categorical
+SocRiskct_23,False,,0.4161,5.0,0.0123,categorical
+ASDBehTreat_23,False,,0.5393,3.0,0.006,categorical
+ScreenTime_23,False,,0.3941,5.0,0.0075,categorical
+SCREENTIME,True,identical duplicate,,5.0,0.0075,
+ASDMed_23,False,,0.5392,3.0,0.006,categorical
+ENGAGE_INTEREST,False,,0.5634,2.0,0.0059,categorical
+LowInterest_23,True,identical duplicate,,2.0,0.0059,
+AutismInd_23,False,,0.4599,3.0,0.0057,categorical
+autism_23,True,identical duplicate,,3.0,0.0057,
+CareCoor_23,False,,0.4146,3.0,0.0068,categorical
+npmCareCoorR_23,True,identical duplicate,,3.0,0.0068,
+CareCoorR_23,True,identical duplicate,,3.0,0.0068,
+BEDTIME,False,,0.4132,5.0,0.0052,categorical
+BedTime_23,False,,0.4132,4.0,0.0052,categorical
+SocRisk2more_23,False,,0.4165,3.0,0.0123,categorical
+ChHlthSt_23,False,,0.4434,3.0,0.0022,categorical
+ASDDrType_23,False,,0.4867,5.0,0.9552,categorical
+nomChHlthSt_23,False,,0.4437,2.0,0.0022,categorical
+A1_PHYSHEALTH,False,,0.3992,5.0,0.0291,categorical
+ATHOMEHC,False,,0.5585,5.0,0.0047,categorical
+ACE6ctHH_23,False,,0.4182,7.0,0.0263,categorical
+RaiseConc_23,False,,0.4138,4.0,0.1725,categorical
+BestChoice_23,False,,0.4142,4.0,0.1722,categorical
+DiscussOpt_23,False,,0.4136,4.0,0.1726,categorical
+FatherHSt_23,False,,0.4372,2.0,0.2297,categorical
+SchlMiss_23,False,,0.4113,6.0,0.0033,categorical
+K7Q02R_R,True,identical duplicate,,6.0,0.0033,
+ACE2more6HH_23,False,,0.4193,3.0,0.0263,categorical
+ACE1,False,,0.4125,4.0,0.0111,categorical
+ACEincome_23,True,identical duplicate,,4.0,0.0111,
+DrCommR_23,False,,0.4214,4.0,0.015,categorical
+SocRisk1more_23,False,,0.5794,2.0,0.0123,categorical

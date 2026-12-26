@@ -1,0 +1,7 @@
+algorithm,cluster,size,share,flourishing_rate
+KMeans,0,6121,0.7651,0.6868
+KMeans,1,1879,0.2349,0.1857
+Agglomerative,0,6497,0.8121,0.6583
+Agglomerative,1,1503,0.1879,0.1836
+GMM,0,5277,0.6596,0.7049
+GMM,1,2723,0.3404,0.3059
