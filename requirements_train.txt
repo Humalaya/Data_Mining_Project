@@ -1,0 +1,4 @@
+-r requirements_B.txt
+lightgbm==4.7.0
+xgboost==3.5.0
+narwhals==2.31.0
